@@ -109,6 +109,8 @@ subplot(3,2,6); plot(t,d6); title("Demod 6");
 <img width="1880" height="990" alt="image" src="https://github.com/user-attachments/assets/eafc89d2-ca63-411b-b619-529c0ab8a950" />
 
 ## CALCULATION:
+<img width="866" height="1280" alt="image" src="https://github.com/user-attachments/assets/dc8d8e2a-4aca-49d1-9b15-2ac4e70ba75d" />
+<img width="899" height="1280" alt="image" src="https://github.com/user-attachments/assets/d1fd78e2-15c2-45fe-a71c-dc70bbf5aa92" />
 
 
 ## RESULT
